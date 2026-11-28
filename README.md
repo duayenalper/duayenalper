@@ -5,8 +5,8 @@ Computer engineer building web and mobile applications, offline browser tools an
 ## Games
 
 - [Map Mayhem](https://duayenalper.github.io/map-mayhem/) — A turn-based dice strategy game with a Rust and WebAssembly core.
-- [Ahenk](https://duayenalper.github.io/ahenk-ios/) — A four-lane browser rhythm game set to classical concerts.
-- [Dominoise](https://github.com/duayenalper/duayenalper-domino-game) — A Unity and C# domino prototype with camera-based player detection.
+- [Ahenk](https://duayenalper.github.io/ahenk/) — A four-lane browser rhythm game set to classical concerts.
+- [Dominoise](https://github.com/duayenalper/dominoise) — A Unity and C# domino prototype with camera-based player detection.
 
 [Browse all games](https://duayenalper.github.io/personal-portfolio/#oyunlar)
 
