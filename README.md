@@ -4,24 +4,24 @@ Computer engineer building web and mobile applications, offline browser tools an
 
 ## Games
 
-- [Map Mayhem](https://duayenalper.github.io/map-mayhem/) — A turn-based dice strategy game with a Rust and WebAssembly core.
 - [Ahenk](https://duayenalper.github.io/ahenk/) — A four-lane browser rhythm game set to classical concerts.
-- [Dominoise](https://github.com/duayenalper/dominoise) — A Unity and C# domino prototype with camera-based player detection.
+- **Gol Olsun** — A turn-based football strategy game in development.
+- [Trust Theory](https://duayenalper.github.io/trust-theory/) — A Turkish adaptation of Nicky Case’s interactive simulation about trust and cooperation.
 
 [Browse all games](https://duayenalper.github.io/personal-portfolio/#oyunlar)
 
 ## Applications
 
-- [Kartvizit](https://github.com/duayenalper/kartvizit) — An offline business card scanner with on-device Turkish and English OCR. [Architecture](https://github.com/duayenalper/kartvizit/blob/main/docs/ARCHITECTURE.md)
 - [Duayen PDF](https://github.com/duayenalper/duayen-pdf) — An offline study tool that turns scanned PDFs into practice tests.
+- [Kartvizit](https://github.com/duayenalper/kartvizit) — An offline business card scanner with on-device Turkish and English OCR. [Architecture](https://github.com/duayenalper/kartvizit/blob/main/docs/ARCHITECTURE.md)
 
 [Browse all applications](https://duayenalper.github.io/personal-portfolio/#uygulamalar)
 
 ## Websites & Themes
 
 - [Caddebostan Clinic](https://duayenalper.github.io/caddebostan-clinic-website/) — A responsive site for clinician profiles, services and appointments.
-- [MI News WordPress Theme](https://github.com/duayenalper/mi-news-wordpress-theme) — A custom theme for online news publications.
-- [Hay Day Help WordPress Theme](https://github.com/duayenalper/hay-day-help-wordpress-theme) — A community theme with trading and moderation workflows.
+- [Cinematic Studio Portfolio](https://duayenalper.github.io/cinematic-studio-portfolio/) — An interactive 3D studio portfolio.
+- [Night Portraits Portfolio](https://duayenalper.github.io/night-portraits-portfolio/) — A photography portfolio with a rotating gallery.
 
 [Browse all websites and themes](https://duayenalper.github.io/personal-portfolio/#calismalar)
 
