@@ -6,13 +6,15 @@ Computer Engineering graduate from Ege University. I build database-backed appli
 
 ## Selected projects
 
-| Project | Focus | Repository |
+| Project | Focus | Portfolio |
 | --- | --- | --- |
-| TellBoss | QR-based hotel guest feedback and staff workflows; NestJS, PostgreSQL, Prisma, RBAC | [Repository](https://github.com/duayenalper/tellboss) |
-| DuayenPDF Study | Offline-first PDF study, exam practice, IndexedDB and coach-to-student material exchange | [Repository](https://github.com/duayenalper/duayenpdf-study) |
-| Claudevizit AI | Local-first OCR, document tools and PWA; React, TypeScript, Tesseract.js, IndexedDB | [Repository](https://github.com/duayenalper/claudevizit) |
-| AHENK | Classical music rhythm game prototype | In development |
-| Disk Football (Gol Olsun) | Physics-based football game prototype | In development |
+| TellBoss | QR-based hotel guest feedback and staff workflows; NestJS, PostgreSQL, Prisma, RBAC | [Product overview](projects/tellboss.md) |
+| DuayenPDF Study | Offline-first PDF study, exam practice, IndexedDB and coach-to-student material exchange | [Product overview](projects/duayenpdf-study.md) |
+| Claudevizit AI | Local-first OCR, document tools and PWA; React, TypeScript, Tesseract.js, IndexedDB | [Product overview](projects/claudevizit.md) |
+| AHENK | Classical music rhythm game prototype | [Product overview](projects/ahenk.md) |
+| Disk Football (Gol Olsun) | Physics-based football game prototype | [Product overview](projects/disk-football.md) |
+
+These public project overviews describe the products and technical focus without distributing implementation code. Product demos and appropriate source access can be discussed individually. Public demos will be linked when verified.
 
 ## Technical toolkit
 
