@@ -1,35 +1,34 @@
 # Abdullah Alper Baş
 
-Computer engineer building web and mobile applications, offline browser tools and games.
+**Software Engineer · Backend & Full-Stack Development** | Ankara, Türkiye
 
-## Games
+Computer Engineering graduate from Ege University. I build database-backed applications, REST APIs, offline-first browser tools and interactive prototypes. I am interested in junior software engineering, backend and full-stack opportunities.
 
-- [Ahenk](https://duayenalper.github.io/ahenk/) — A four-lane browser rhythm game set to classical concerts.
-- **Gol Olsun** — A turn-based football strategy game in development.
-- [Trust Theory](https://duayenalper.github.io/trust-theory/) — A Turkish adaptation of Nicky Case’s interactive simulation about trust and cooperation.
+## Selected projects
 
-[Browse all games](https://duayenalper.github.io/personal-portfolio/#oyunlar)
+| Project | Focus | Repository |
+| --- | --- | --- |
+| TellBoss | QR-based hotel guest feedback and staff workflows; NestJS, PostgreSQL, Prisma, RBAC | [Repository](https://github.com/duayenalper/tellboss) |
+| DuayenPDF Study | Offline-first PDF study, exam practice, IndexedDB and coach-to-student material exchange | [Repository](https://github.com/duayenalper/duayenpdf-study) |
+| Claudevizit AI | Local-first OCR, document tools and PWA; React, TypeScript, Tesseract.js, IndexedDB | [Repository](https://github.com/duayenalper/claudevizit) |
+| AHENK | Classical music rhythm game prototype | In development |
+| Disk Football (Gol Olsun) | Physics-based football game prototype | In development |
 
-## Applications
+## Technical toolkit
 
-- [Duayen PDF](https://github.com/duayenalper/duayen-pdf) — An offline study tool that turns scanned PDFs into practice tests.
-- [Kartvizit](https://github.com/duayenalper/kartvizit) — An offline business card scanner with on-device Turkish and English OCR. [Architecture](https://github.com/duayenalper/kartvizit/blob/main/docs/ARCHITECTURE.md)
+- **Backend:** TypeScript, NestJS, REST APIs, PostgreSQL, Prisma
+- **Frontend & mobile:** React, Next.js, React Native, Expo, Vite
+- **Tools & quality:** Git, Docker, Docker Compose, automated testing, Playwright
+- **Other:** Python, SQL, C#, Unity, Django/Open edX
 
-[Browse all applications](https://duayenalper.github.io/personal-portfolio/#uygulamalar)
+## Additional public work
 
-## Websites & Themes
+- [Hair salon website](https://github.com/duayenalper/website-kuafor) — Responsive business website.
+- [Hay Day Help WordPress theme](https://github.com/duayenalper/hay-day-help-wordpress-theme) — WordPress theme customization.
+- [Ames Housing Price Prediction](https://github.com/duayenalper/ames-housing-price-prediction) — Regression model comparison.
 
-- [Caddebostan Clinic](https://duayenalper.github.io/caddebostan-clinic-website/) — A responsive site for clinician profiles, services and appointments.
-- [Cinematic Studio Portfolio](https://duayenalper.github.io/cinematic-studio-portfolio/) — An interactive 3D studio portfolio.
-- [Night Portraits Portfolio](https://duayenalper.github.io/night-portraits-portfolio/) — A photography portfolio with a rotating gallery.
+## Connect
 
-[Browse all websites and themes](https://duayenalper.github.io/personal-portfolio/#calismalar)
+[LinkedIn](https://www.linkedin.com/in/duayenalper/) · [Product portfolio / company page](https://www.linkedin.com/company/abdullah-alper-bas/)
 
-## Experiments
-
-- [BENZE Browser Vision](https://github.com/duayenalper/benze-browser-vision) — A browser vision lab for on-device camera inference.
-- [Ames Housing Price Prediction](https://github.com/duayenalper/ames-housing-price-prediction) — A comparison of regression models on the Ames Housing dataset.
-
-[Browse all experiments](https://duayenalper.github.io/personal-portfolio/#deneyler)
-
-[Portfolio](https://duayenalper.github.io/personal-portfolio/) · [Instagram](https://www.instagram.com/alperdigital/)
+Open to collaboration, technical discussions and software engineering opportunities.
