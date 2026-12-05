@@ -12,7 +12,10 @@ Local-first business card OCR, editing, archiving and document tools. Privacy-fo
 React, TypeScript, Tesseract.js, IndexedDB, Dexie, Workbox.
 
 ## Current status
-Available for portfolio review; public demo URL will be listed after deployment is verified.
+Published web application.
+
+## Live link
+[Live demo](https://claudevizit.duayenalper.com/)
 
 ## Access
 The implementation is not distributed through this portfolio. Source-code access and product demonstrations can be discussed individually through [LinkedIn](https://www.linkedin.com/in/duayenalper/).

@@ -2,7 +2,9 @@
 
 **Software Engineer · Backend & Full-Stack Development** | Ankara, Türkiye
 
-Computer Engineering graduate from Ege University. I build database-backed applications, REST APIs, offline-first browser tools and interactive prototypes. I am interested in junior software engineering, backend and full-stack opportunities.
+Computer Engineering graduate from Ege University. I build database-backed applications, REST APIs, offline-first browser tools and interactive prototypes. I am interested in software engineering, backend and full-stack opportunities.
+
+[Portfolio](https://duayenalper.com/) · [CV (PDF)](https://duayenalper.com/assets/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/duayenalper/)
 
 ## Selected projects
 
@@ -14,7 +16,13 @@ Computer Engineering graduate from Ege University. I build database-backed appli
 | AHENK | Classical music rhythm game prototype | [Product overview](projects/ahenk.md) |
 | Disk Football (Gol Olsun) | Physics-based football game prototype | [Product overview](projects/disk-football.md) |
 
-These public project overviews describe the products and technical focus without distributing implementation code. Product demos and appropriate source access can be discussed individually. Public demos will be linked when verified.
+These public project overviews describe the products and technical focus without distributing implementation code. Product demos and appropriate source access can be discussed individually. Verified live links: [DuayenPDF](https://pdf.duayenalper.com/) · [Claudevizit](https://claudevizit.duayenalper.com/) · [AHENK](https://ahenk.duayenalper.com/) · [Salon theme](https://kuafor.duayenalper.com/) · [Dental theme](https://dental.duayenalper.com/) · [Demo gallery](https://demo.duayenalper.com/).
+
+## Engineering evidence
+
+- **TellBoss V2:** [R5-FINAL staging acceptance](https://github.com/duayenalper/tellboss/blob/v2/docs/results/R5-FINAL.md) — 28 migrations, six scenarios, eight verified roadmap steps; synthetic local staging, not a completed hotel pilot.
+- **Claudevizit:** [Architecture](https://github.com/duayenalper/claudevizit/blob/main/docs/ARCHITECTURE.md) and [testing](https://github.com/duayenalper/claudevizit/blob/main/docs/TESTING.md).
+- **DuayenPDF:** [Technical documentation](https://github.com/duayenalper/duayenpdf-study/blob/main/README.md).
 
 ## Technical toolkit
 
@@ -26,7 +34,7 @@ These public project overviews describe the products and technical focus without
 ## Additional public work
 
 - [Hair salon website](https://github.com/duayenalper/website-kuafor) — Responsive business website.
-- [Hay Day Help WordPress theme](https://github.com/duayenalper/hay-day-help-wordpress-theme) — WordPress theme customization.
+- [WordPress news theme](https://github.com/duayenalper/mi-news-wordpress-theme) — WordPress theme customization.
 - [Ames Housing Price Prediction](https://github.com/duayenalper/ames-housing-price-prediction) — Regression model comparison.
 
 ## Connect

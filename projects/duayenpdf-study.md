@@ -12,7 +12,10 @@ Offline-first PDF study and exam practice, with question tracking, study goals, 
 TypeScript, browser storage, IndexedDB, PWA.
 
 ## Current status
-Available for portfolio review; public demo URL will be listed after deployment is verified.
+Published web application.
+
+## Live link
+[Live demo](https://pdf.duayenalper.com/)
 
 ## Access
 The implementation is not distributed through this portfolio. Source-code access and product demonstrations can be discussed individually through [LinkedIn](https://www.linkedin.com/in/duayenalper/).
