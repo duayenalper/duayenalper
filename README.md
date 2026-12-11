@@ -12,16 +12,16 @@ Computer Engineering graduate from Ege University. I build database-backed appli
 | --- | --- | --- |
 | TellBoss | QR-based hotel guest feedback and staff workflows; NestJS, PostgreSQL, Prisma, RBAC | [Product overview](projects/tellboss.md) |
 | DuayenPDF Study | Offline-first PDF study, exam practice, IndexedDB and coach-to-student material exchange | [Product overview](projects/duayenpdf-study.md) |
-| Claudevizit AI | Local-first OCR, document tools and PWA; React, TypeScript, Tesseract.js, IndexedDB | [Product overview](projects/claudevizit.md) |
+| Duayen Tools | Privacy-focused productivity suite: digital cards, batch images, PDFs and verified question banks; React, TypeScript, browser OCR | [Product overview](projects/duayen-tools.md) |
 | AHENK | Classical music rhythm game prototype | [Product overview](projects/ahenk.md) |
 | Disk Football (Gol Olsun) | Physics-based football game prototype | [Product overview](projects/disk-football.md) |
 
-These public project overviews describe the products and technical focus without distributing implementation code. Product demos and appropriate source access can be discussed individually. Verified live links: [DuayenPDF](https://pdf.duayenalper.com/) · [Claudevizit](https://claudevizit.duayenalper.com/) · [AHENK](https://ahenk.duayenalper.com/) · [Salon theme](https://kuafor.duayenalper.com/) · [Dental theme](https://dental.duayenalper.com/) · [Demo gallery](https://demo.duayenalper.com/).
+These public project overviews describe the products and technical focus without distributing implementation code. Product demos and appropriate source access can be discussed individually. Verified live links: [DuayenPDF](https://pdf.duayenalper.com/) · [Duayen Tools](https://claudevizit.duayenalper.com/) · [AHENK](https://ahenk.duayenalper.com/) · [Salon theme](https://kuafor.duayenalper.com/) · [Dental theme](https://dental.duayenalper.com/) · [Demo gallery](https://demo.duayenalper.com/).
 
 ## Engineering evidence
 
 - **TellBoss V2:** [R5-FINAL staging acceptance](https://github.com/duayenalper/tellboss/blob/v2/docs/results/R5-FINAL.md) — 28 migrations, six scenarios, eight verified roadmap steps; synthetic local staging, not a completed hotel pilot.
-- **Claudevizit:** [Architecture](https://github.com/duayenalper/claudevizit/blob/main/docs/ARCHITECTURE.md) and [testing](https://github.com/duayenalper/claudevizit/blob/main/docs/TESTING.md).
+- **Duayen Tools:** [Architecture](https://github.com/duayenalper/claudevizit/blob/main/docs/ARCHITECTURE.md) and [testing](https://github.com/duayenalper/claudevizit/blob/main/docs/TESTING.md).
 - **DuayenPDF:** [Technical documentation](https://github.com/duayenalper/duayenpdf-study/blob/main/README.md).
 
 ## Technical toolkit

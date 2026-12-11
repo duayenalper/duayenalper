@@ -1,21 +1,3 @@
-# Claudevizit AI
+# Duayen Tools
 
-[← Portfolio](../README.md)
-
-## Problem
-Professionals need to extract and organize card and document data without unnecessary cloud storage.
-
-## Product
-Local-first business card OCR, editing, archiving and document tools. Privacy-focused design without an account requirement.
-
-## Technical focus
-React, TypeScript, Tesseract.js, IndexedDB, Dexie, Workbox.
-
-## Current status
-Published web application.
-
-## Live link
-[Live demo](https://claudevizit.duayenalper.com/)
-
-## Access
-The implementation is not distributed through this portfolio. Source-code access and product demonstrations can be discussed individually through [LinkedIn](https://www.linkedin.com/in/duayenalper/).
+[View the updated project overview](duayen-tools.md).
