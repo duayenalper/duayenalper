@@ -19,6 +19,6 @@ React, TypeScript, Vite, Tesseract.js, Web Workers, IndexedDB/Dexie, Workbox, PD
 The four-tool web application is available at the current live address. The Duayen Tools branding update is a release candidate; CI passed, and production cutover is pending.
 
 ## Live link
-[Open tools](https://claudevizit.duayenalper.com/)
+[Open tools](https://tools.duayenalper.com/)
 
-[Source repository](https://github.com/duayenalper/claudevizit)
+[Source repository](https://github.com/duayenalper/duayen-tools)
